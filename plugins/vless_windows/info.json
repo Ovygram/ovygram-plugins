@@ -1,0 +1,14 @@
+{
+  "id": "vless_windows",
+  "name": "VLESS · Подписки (Windows)",
+  "description": "Импорт профилей VLESS из HTTPS-подписок, текста, Base64, JSON и Clash YAML. Поиск серверов и раздельные маршруты для Telegram, файлов, встроенных страниц и Mini Apps. Проверка выходного IP через локальный прокси. Движок Xray входит в архив плагина.",
+  "versions": [
+    {
+      "version": "1.0.11",
+      "author": "Ovygram",
+      "release_sequence": 1,
+      "url": "https://raw.githubusercontent.com/Ovygram/ovygram-plugins/caed6096054e16626f50469aeb3c81c3398a9872/plugins/vless_windows/1.0.11/vless_windows.ovyzip",
+      "package_type": "ovyzip"
+    }
+  ]
+}
