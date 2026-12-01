@@ -9,6 +9,13 @@
       "release_sequence": 1,
       "url": "https://raw.githubusercontent.com/Ovygram/ovygram-plugins/caed6096054e16626f50469aeb3c81c3398a9872/plugins/vless_windows/1.0.11/vless_windows.ovyzip",
       "package_type": "ovyzip"
+    },
+    {
+      "version": "1.0.13",
+      "author": "Ovygram",
+      "release_sequence": 2,
+      "url": "https://raw.githubusercontent.com/Ovygram/ovygram-plugins/075ff045fffba72621ca09fb2c430600eb0c7f50/plugins/vless_windows/1.0.13/vless_windows.ovyzip",
+      "package_type": "ovyzip"
     }
   ]
 }
